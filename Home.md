@@ -1,0 +1,1 @@
+The wiki for this project can be found [here](https://andreashgk.github.io/mithril-shell/).
